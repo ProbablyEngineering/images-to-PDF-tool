@@ -2,6 +2,11 @@
 
 i did not want to pay 0.99 usd for 7 days of turning images into PDF files so i created this tool
 
+needs to run:
+```
+pip install pillow
+```
+
 run using:
 ```
 python main.py .\images\ output.pdf
